@@ -24,6 +24,30 @@
           "value": "四种二十一项数列的规避着色。"
         }
       },
+      "review": {
+        "boundary_cases": "The second and third blue gap values equal the upper bound. The red residues in the second and third rows are endpoints of their closed half-period intervals.",
+        "correspondence": {
+          "conclusion": "For each of the four rows of the table, the specified spherical coloring avoids a red three-term progression at spacing $\\sqrt{R}$ and a blue twenty-one-term progression at spacing $\\sqrt{U}$. The target checks $U=qR$, the closed half-period interval for $R$, and the exact blue gap and its bound.",
+          "correspondence": "The four literal calls bind the six numerical columns of the source table.",
+          "definitions": "The spherical coloring checks the integer part of squared norm modulo the row's modulus.",
+          "hypotheses": "The table fixes the modulus, red residue count, ratio and both squared spacings. The avoidance claims apply in each Euclidean dimension.",
+          "reviewer": "site-review-c9RwSssm9C9cZA1XpLV0IJJinYjRawV5zT0u104bZ1g",
+          "scope": "Section 3.3, four explicit colorings, page 8",
+          "source_statement": "For four of these eight fractions, the following choices satisfy $U=qR$, with $R\\in[s,p/2-s]\\pmod{p/2}$ and $G_{p,21}(U)\\leq s$ : $q$ $p$ $s$ $R$ $U$ $G_{p,21}(U)$ $2/23$ $5$ $1$ $1$ $2/23$ $203/207$ $1/8$ $9$ $2$ $23/2$ $23/16$ $2$ $1/10$ $33$ $8$ $115/2$ $23/4$ $8$ $2/11$ $5$ $1$ $27/2$ $27/11$ $75/77$ The values in the last column are computed using ( 11 ). For each row, Lemma 2.2 shows that the coloring ( 5 ), with the listed values of $p$ and $s$, contains neither a red three-term progression with spacing $\\sqrt{R}$ nor a blue $21$ -term progression with spacing $\\sqrt{U}$. Rescaling by $1/\\sqrt{R}$ completes the proof. ∎"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "The table fixes the modulus, red residue count, ratio and both squared spacings. The avoidance claims apply in each Euclidean dimension.",
+        "evidence": {
+          "audit_sha256": "c003e77115be029ed5e38bd17fde5d71e702bf17791c7e7c8f966c5ed3f83573",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7e5b8ca7ab4bb940cc6318da70a00256197f5f0aaf0b0c6bbc91f325267a7bec"
+        },
+        "nonvacuity": "All four rows use positive spacings, and Euclidean dimensions include one.",
+        "preparer": "site-publication-66e5e6669fcc604f75e037193c3cbadf48162396",
+        "reviewer": "site-review-c9RwSssm9C9cZA1XpLV0IJJinYjRawV5zT0u104bZ1g",
+        "source_sha256": "35bd9cfd417e55dfca61cb9b6c93adf9fc3e6d7108787ba02609ac8de9a41edd",
+        "target_digest": "762b758e8d724c0d0f7621c4c700a4dd5fa94208c01cc5f2c5b177fa9eac39bb"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "66e5e6669fcc604f75e037193c3cbadf48162396",
         "sha256": "35bd9cfd417e55dfca61cb9b6c93adf9fc3e6d7108787ba02609ac8de9a41edd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "762b758e8d724c0d0f7621c4c700a4dd5fa94208c01cc5f2c5b177fa9eac39bb"
     }
   }
