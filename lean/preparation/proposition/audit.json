@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The red representatives for the four rows are one, five halves, eight and one. The closed red interval includes all of them, including endpoints.",
+      "clause": "source-claim",
+      "conclusion": "The target checks each exact gap and threshold and proves avoidance for its specified coloring and two unscaled spacings.",
+      "definitions": "The coloring is exactly the floor of the squared norm modulo p compared with the row's red residue count s.",
+      "dependencies": "Real floor and integer modulo encode the coloring, and the cycle-gap maximum and closed interval condition use Lemmas 2.2 and 2.4.",
+      "hypotheses": "Each row has positive rational squared spacings. Its data satisfy the stated ratio and the strict comparison of four s with p.",
+      "nonvacuity": "In the first row the displayed color rule acts on every point of the real line. Its step norms one and the root of two twenty-thirds are both realized.",
+      "quantifiers": "The four table rows are fixed. Each candidate coloring must avoid the two configurations in every Euclidean dimension.",
+      "scope_and_credit": "The specified parameters and their admissibility are the four rows of Leung and Yip on page 8. Rescaling gives their stated ratio cases.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7e5b8ca7ab4bb940cc6318da70a00256197f5f0aaf0b0c6bbc91f325267a7bec",
+  "repository": "lean4human/L4H-20261212-230306-CF9F-EuclideanRamseyTwentyOneExamples",
+  "reviewer_operation": "site-review-c9RwSssm9C9cZA1XpLV0IJJinYjRawV5zT0u104bZ1g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The new target fixes all four parameter tuples and checks the multiplicative ratio, red interval, exact blue gap and red and blue avoidance for the specified floor-residue coloring. The exact gap computations and boundary red representatives agree with the printed table.",
+  "source_digest": "35bd9cfd417e55dfca61cb9b6c93adf9fc3e6d7108787ba02609ac8de9a41edd",
+  "target_id": "proposition"
+}
