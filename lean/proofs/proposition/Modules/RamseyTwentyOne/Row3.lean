@@ -1,4 +1,4 @@
-import RamseyTwentyOne.GapChecks
+import RamseyTwentyOne.Row2
 
 namespace RamseyTwentyOne
 
